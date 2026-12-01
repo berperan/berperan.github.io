@@ -212,7 +212,23 @@
 									<h2>WINDOWS</h2>
 								</header>
 								<p>
-									Nada por ahora <br>
+INFO TPM
+Posted on 29/11/2026
+
+<br>PS C:\WINDOWS\system32> Get-Tpm
+<br>
+<br>PS C:\WINDOWS\system32> tpmtool getdeviceinformation
+<br>
+<br>PS C:\WINDOWS\system32> manage-bde -status
+<br>
+<br>PS C:\WINDOWS\system32> Get-CimInstance Win32_BaseBoard |
+
+        Select-Object Manufacturer,Product,Version,SerialNumber
+
+<br>PS C:\WINDOWS\system32> Confirm-SecureBootUEFI
+
+<br>PS C:\WINDOWS\system32> Get-Disk | Select-Object Number,PartitionStyle
+									 <br>
 									Ultimo commit 01/12/2026
 								</p>
 							</div>
